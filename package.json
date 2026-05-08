@@ -1,0 +1,18 @@
+{
+  "name": "firebase-wordcloud",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "firebase": "^12.1.0",
+    "wordcloud": "^1.2.3"
+  },
+  "devDependencies": {
+    "vite": "^7.1.3"
+  }
+}
